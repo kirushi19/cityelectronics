@@ -1,0 +1,7 @@
+product name	quantity	price	imagePath
+-----------------------------------------------------------------------------------------------------------------
+monitor	50	75000.00	images/monitor.jpeg
+cpu	50	45000.00	images/cpu.jpeg
+oven	50	38000.00	images/oven.jpg
+toaster	50	35000.00	images/toaster.png
+fridge	50	125000.00	images/fridge.jpeg
